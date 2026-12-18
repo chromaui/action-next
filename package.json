@@ -1,6 +1,6 @@
 {
   "name": "chromatic",
-  "version": "19.0.2--canary.30d6121.0",
+  "version": "19.0.2--canary.4fea09d.0",
   "description": "Automate visual testing across browsers. Gather UI feedback. Versioned documentation.",
   "keywords": [
     "storybook-addon",
@@ -151,7 +151,6 @@
     "junit-report-builder": "3.1.0",
     "knip": "^6.43.0",
     "listr": "0.14.3",
-    "listr-update-renderer": "^0.5.0",
     "mime-types": "^3.0.2",
     "mock-fs": "^5.1.2",
     "no-proxy": "^1.0.3",
