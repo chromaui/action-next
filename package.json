@@ -1,6 +1,6 @@
 {
   "name": "chromatic",
-  "version": "19.0.4--canary.8089bc8.0",
+  "version": "19.0.4--canary.ee7818a.0",
   "description": "Automate visual testing across browsers. Gather UI feedback. Versioned documentation.",
   "keywords": [
     "storybook-addon",
@@ -135,6 +135,7 @@
     "eslint-plugin-unicorn": "^59.0.1",
     "execa": "^10.2.1",
     "fake-tag": "^5.0.0",
+    "fast-check": "^5.0.0",
     "filesize": "^11.0.29",
     "fs-extra": "^11.4.1",
     "globals": "^15.3.0",
